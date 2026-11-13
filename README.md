@@ -1,7 +1,7 @@
 # Do Multimodal Models Decide Consistently on Equivalent Optical Spectra?
 
 Task definitions, per-response results and analysis code for the paper *Do Multimodal Models Decide Consistently on
-Equivalent Optical Spectra?* (Ziyuan Wang, Genliang Zhu, Xiaobo Chen, 2026). arXiv link: to be added.
+Equivalent Optical Spectra?* (Ziyuan Wang, Genliang Zhu, Xiaobo Chen, 2026). arXiv: [2611.00428](https://arxiv.org/abs/2611.00428).
 
 The same measured spectrum is shown to decision models as four tables (nm, µm, scientific notation, eV) and two plots
 (nm, eV), and partial spectra test whether a model abstains when the evidence needed for the answer is missing.
@@ -70,6 +70,9 @@ original datasets. The code is released under the MIT License (`LICENSE`).
   title  = {Do Multimodal Models Decide Consistently on Equivalent Optical Spectra?},
   author = {Wang, Ziyuan and Zhu, Genliang and Chen, Xiaobo},
   year   = {2026},
-  note   = {arXiv preprint}
+  eprint = {2611.00428},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url    = {https://arxiv.org/abs/2611.00428}
 }
 ```
